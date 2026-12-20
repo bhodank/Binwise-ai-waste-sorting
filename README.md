@@ -352,7 +352,7 @@ APP_URL="MY_APP_URL"
 
 ## 18. 👤 Author & Acknowledgements
 
-- **Author:** `[Your Name]` — add your GitHub profile link or institution here before publishing.
+- **Author:** `BHODAN K` — add your GitHub profile link or institution here before publishing.
 - **Acknowledgements:**
   - Powered by **Google Gemini** (`@google/genai`) for real-time text classification, image identification, conversational guidance, and decision-tree explanations.
   - Built with **React**, **Vite**, **Tailwind CSS**, **Express**, **TypeScript**, and **Lucide Icons**.
