@@ -3,7 +3,11 @@
 > **Sort Smart. Live Green.**  
 > An AI-powered waste sorting and environmental awareness web application helping students, households, and communities identify everyday waste, reduce recycling contamination, and build better daily sorting habits.
 
----
+---## 🌐 Live Demo
+
+Try BinWise here:
+
+[Launch BinWise – AI-Powered Waste Sorting Assistant](https://binwise-ai-powered-waste-sorting-assistant.ai.studio/)
 
 ## 1. 📖 Project Overview
 
@@ -258,8 +262,8 @@ A personal learning dashboard powered by browser `localStorage` (`binwise_journe
 
 1. **Clone the repository**
    ```bash
-   git clone <your-github-repository-url>
-   cd <repository-folder>
+   git clone https://github.com/bhodank/Binwise-ai-waste-sorting.git
+cd Binwise-ai-waste-sorting
    ```
 
 2. **Install dependencies**
@@ -352,7 +356,7 @@ APP_URL="MY_APP_URL"
 
 ## 18. 👤 Author & Acknowledgements
 
-- **Author:** `BHODAN K` — add your GitHub profile link or institution here before publishing.
+- ** Author: [BHODAN K](https://github.com/bhodank).
 - **Acknowledgements:**
   - Powered by **Google Gemini** (`@google/genai`) for real-time text classification, image identification, conversational guidance, and decision-tree explanations.
   - Built with **React**, **Vite**, **Tailwind CSS**, **Express**, **TypeScript**, and **Lucide Icons**.
