@@ -1,0 +1,6 @@
+{
+  "name": "BinWise – AI-Powered Waste Sorting Assistant",
+  "description": "Sort Smart. Live Green. Identify everyday waste items and learn how to segregate wet waste, dry waste, and e-waste properly at home or on campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
